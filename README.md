@@ -131,7 +131,8 @@ Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integr
 | | | |
 |:-:|:-:|:-:|
 | <img src="capturas/app/01_ajolote_en_la_app.png" width="230"><br>Ajolote en la app | <img src="capturas/app/02_dar_de_comer.png" width="230"><br>Dar de comer | <img src="capturas/app/03_explicacion_antes_del_permiso.png" width="230"><br>Explicacion antes del permiso |
-| <img src="capturas/app/04_ajustes_de_avisos.png" width="230"><br>Ajustes de avisos |   |   |
+| <img src="capturas/app/04_ajustes_de_avisos.png" width="230"><br>Ajustes de avisos | <img src="capturas/app/05_avisos_programados.png" width="230"><br>Avisos programados | <img src="capturas/app/06_tiene_hambre_toque_en_aviso.png" width="230"><br>Tiene hambre toque en aviso |
+| <img src="capturas/app/07_famelico.png" width="230"><br>Famelico | <img src="capturas/app/08_despues_de_comer.png" width="230"><br>Despues de comer |   |
 
 **La prueba de integraci&oacute;n ejecutada desde el cmd**
 
